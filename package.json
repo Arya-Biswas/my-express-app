@@ -1,0 +1,33 @@
+{
+  "name": "my-express-app",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arya-Biswas/my-express-app.git"
+  },
+  "keywords": [
+    "javascriot",
+    "node",
+    "mongodb"
+  ],
+  "author": "Arya Biswas",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Arya-Biswas/my-express-app/issues"
+  },
+  "homepage": "https://github.com/Arya-Biswas/my-express-app#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "joi": "^17.13.3",
+    "mongoose": "^8.19.1",
+    "nodemon": "^3.1.10"
+  }
+}
